@@ -3,9 +3,10 @@
 **SangLink** là phần mềm chuyên dụng giúp quản lý, hiển thị màn hình và điều khiển đồng bộ dàn **iPhone** qua kết nối USB dành riêng cho **macOS (Apple Silicon & Intel)**.
 
 - 🌐 **Trang chủ chính thức**: https://sanglink.com
-- 📦 **Phiên bản mới nhất**: `v4.0.12`
+- 📦 **Phiên bản mới nhất**: `v4.0.12` *(các bản cũ đã tạm ngừng tải để đảm bảo an toàn)*
 - ⬇️ **Tải bản cài đặt macOS (.dmg)**: [SangLink-v4.0.12.dmg](https://github.com/ganhhcrjvn-beep/sanglink-macos/releases/download/v4.0.12/SangLink-v4.0.12.dmg)
 - ⬇️ **Tải bản đóng gói trực tiếp (.zip)**: [SangLink.zip](https://github.com/ganhhcrjvn-beep/sanglink-macos/releases/download/v4.0.12/SangLink.zip)
+- 🪟 **Dành cho người dùng Windows**: [sanglink-windows](https://github.com/ganhhcrjvn-beep/sanglink-windows)
 
 ---
 
@@ -51,3 +52,4 @@
 - Website: https://sanglink.com
 - Điều khoản sử dụng: https://sanglink.com/terms
 - Chính sách bảo mật: https://sanglink.com/privacy
+- Phiên bản Windows: [sanglink-windows](https://github.com/ganhhcrjvn-beep/sanglink-windows)
