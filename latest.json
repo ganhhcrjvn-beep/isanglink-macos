@@ -2,12 +2,12 @@
   "version": "4.0.14",
   "notes": "iSangLink macOS v4.0.14 (Universal arm64 + x86_64): Đồng bộ toàn bộ Hộp công cụ VIP (Kích hoạt & Skip Setup 3uTools, Xóa nhanh, Dev Mode & WDA, Cài đặt thiết bị 12x, Đăng nhập App Store & tải app hàng loạt, Chẩn đoán hệ thống Mac/LAN/Cloud & Tự động cập nhật).",
   "patch_url": "https://github.com/ganhhcrjvn-beep/isanglink-macos/releases/download/v4.0.14/iSangLink.zip",
-  "patch_sha256": "13225b917a8b5831ca6f5a4c7ed00d615cd12cadce158ce16106fdab471b7cc9",
+  "patch_sha256": "86a0ef4e7fdbf6b0ff1e3252926d163201804d22106538b0f0d4e87197637c36",
   "patch_size_mb": 62.79,
   "full_url": "https://github.com/ganhhcrjvn-beep/isanglink-macos/releases/download/v4.0.14/iSangLink.zip",
-  "full_sha256": "13225b917a8b5831ca6f5a4c7ed00d615cd12cadce158ce16106fdab471b7cc9",
+  "full_sha256": "86a0ef4e7fdbf6b0ff1e3252926d163201804d22106538b0f0d4e87197637c36",
   "full_size_mb": 62.79,
   "dmg_url": "https://github.com/ganhhcrjvn-beep/isanglink-macos/releases/download/v4.0.14/iSangLink-v4.0.14.dmg",
-  "dmg_sha256": "710c0c8ef54d9ab33b7e1730effe50645564b5064d772cb9d7e446bddc198342",
+  "dmg_sha256": "53d8d8e21ec62c54b59ef0dcdf345adfaac781bfe88a3d35ddafd5e67e544b5d",
   "dmg_size_mb": 62.61
 }
