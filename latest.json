@@ -1,13 +1,13 @@
 {
-  "version": "4.0.12",
-  "notes": "SangLink macOS v4.0.12 (Universal arm64 + x86_64): Đồng bộ toàn bộ Hộp công cụ VIP (Kích hoạt & Skip Setup 3uTools, Xóa nhanh, Dev Mode & WDA, Cài đặt thiết bị 12x, Đăng nhập App Store & tải app hàng loạt, Chẩn đoán hệ thống Mac/LAN/Cloud & Tự động cập nhật).",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-macos/releases/download/v4.0.12/SangLink.zip",
-  "patch_sha256": "ad3a89f8956407a8d6b764e4d02e57da4250e652b5cfe70d12210f5319348319",
-  "patch_size_mb": 62.7,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-macos/releases/download/v4.0.12/SangLink.zip",
-  "full_sha256": "ad3a89f8956407a8d6b764e4d02e57da4250e652b5cfe70d12210f5319348319",
-  "full_size_mb": 62.7,
-  "dmg_url": "https://github.com/ganhhcrjvn-beep/sanglink-macos/releases/download/v4.0.12/SangLink-v4.0.12.dmg",
-  "dmg_sha256": "e4d9519f23fbf489b1468845d7f9de56b2347bcb2a35e5f4aa5b45a9b8a34816",
-  "dmg_size_mb": 62.53
+  "version": "4.0.14",
+  "notes": "iSangLink macOS v4.0.14 (Universal arm64 + x86_64): Đồng bộ toàn bộ Hộp công cụ VIP (Kích hoạt & Skip Setup 3uTools, Xóa nhanh, Dev Mode & WDA, Cài đặt thiết bị 12x, Đăng nhập App Store & tải app hàng loạt, Chẩn đoán hệ thống Mac/LAN/Cloud & Tự động cập nhật).",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/isanglink-macos/releases/download/v4.0.14/iSangLink.zip",
+  "patch_sha256": "13225b917a8b5831ca6f5a4c7ed00d615cd12cadce158ce16106fdab471b7cc9",
+  "patch_size_mb": 62.79,
+  "full_url": "https://github.com/ganhhcrjvn-beep/isanglink-macos/releases/download/v4.0.14/iSangLink.zip",
+  "full_sha256": "13225b917a8b5831ca6f5a4c7ed00d615cd12cadce158ce16106fdab471b7cc9",
+  "full_size_mb": 62.79,
+  "dmg_url": "https://github.com/ganhhcrjvn-beep/isanglink-macos/releases/download/v4.0.14/iSangLink-v4.0.14.dmg",
+  "dmg_sha256": "710c0c8ef54d9ab33b7e1730effe50645564b5064d772cb9d7e446bddc198342",
+  "dmg_size_mb": 62.61
 }
